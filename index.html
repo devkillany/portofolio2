@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" class="cyber-theme">
+<head>
+    <!-- 
+    ====================================================================
+        SYSTEM: MK-OS PORTFOLIO
+        OPERATOR: SENIOR ENG. MOHAMED ALKILLANY
+        VERSION: 4.0 (CYBERPUNK EDITION)
+        STATUS: ONLINE
+    ====================================================================
+    -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>SYSTEM_ROOT :: MOHAMED ALKILLANY</title>
+    
+    <!-- Meta Data -->
+    <meta name="description" content="Accessing Portfolio Data of Senior Full Stack Developer Mohamed Alkillany.">
+    <meta name="theme-color" content="#00f3ff">
+
+    <!-- Favicon (System Icon) -->
+    <link rel="icon" href="transssss.png" type="image/png">
+
+    <!-- FUTURISTIC FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Orbitron (Headings), Rajdhani (UI), Share Tech Mono (Code/Data) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Main Core Stylesheet -->
+    <link rel="stylesheet" href="Protofolio2.css">
+</head>
+
+<body>
+
+    <!-- 
+    =============================================
+        LAYER 0: BACKGROUND SYSTEMS
+    =============================================
+    -->
+    <!-- 3D Grid / Matrix Canvas -->
+    <canvas id="cyber-canvas"></canvas>
+    
+    <!-- CRT Screen Effects (Scanlines + Vignette) -->
+    <div class="screen-overlay"></div>
+    <div class="scanlines"></div>
+    <div class="noise-bg"></div>
+
+    <!-- 
+    =============================================
+        LAYER 1: SYSTEM BOOT (PRELOADER)
+    =============================================
+    -->
+    <div id="system-boot" class="boot-screen">
+        <div class="boot-terminal">
+            <div class="terminal-text">
+                <p>> INITIALIZING MK-OS KERNEL...</p>
+                <p>> LOADING MODULES: <span class="loading-dots">HTML5, CSS3, JS, REACT, PYTHON</span></p>
+                <p>> DECRYPTING SECURE DATA...</p>
+                <p>> ESTABLISHING UPLINK TO CAIRO SERVER...</p>
+                <p class="success">> ACCESS GRANTED.</p>
+            </div>
+            <div class="boot-bar">
+                <div class="boot-progress"></div>
+            </div>
+            <div class="boot-glitch" data-text="MOHAMED ALKILLANY">MOHAMED ALKILLANY</div>
+        </div>
+    </div>
+
+    <!-- 
+    =============================================
+        LAYER 2: HUD INTERFACE (UI)
+    =============================================
+    -->
+    
+    <!-- Top HUD Bar -->
+    <header class="cyber-header">
+        <div class="container-fluid">
+            <!-- Logo Area -->
+            <div class="cyber-logo">
+                <div class="logo-glitch" data-text="MK_DEV">MK_DEV</div>
+                <span class="status-indicator online"></span>
+            </div>
+
+            <!-- Navigation (Holographic Style) -->
+            <nav class="cyber-nav">
+                <ul>
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link" data-text="HOME">
+                            <span class="link-bracket">[</span> HOME <span class="link-bracket">]</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link" data-text="DATA_FILE">
+                            <span class="link-bracket">[</span> DATA_FILE <span class="link-bracket">]</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link" data-text="ABILITIES">
+                            <span class="link-bracket">[</span> ABILITIES <span class="link-bracket">]</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link" data-text="MISSIONS">
+                            <span class="link-bracket">[</span> MISSIONS <span class="link-bracket">]</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-text="UPLINK">
+                            <span class="link-bracket">[</span> UPLINK <span class="link-bracket">]</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Audio/Settings Toggle -->
+            <div class="system-controls">
+                <button id="sound-toggle" class="cybr-btn icon-only">
+                    <i class="fas fa-volume-up"></i>
+                    <span aria-hidden>_</span>
+                    <span aria-hidden class="cybr-btn__glitch">_</span>
+                </button>
+                <div class="mobile-burger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+        <div class="header-border-bottom"></div>
+    </header>
+
+    <!-- Side HUD Elements (Decorations) -->
+    <div class="hud-sidebar left">
+        <div class="hud-line"></div>
+        <div class="hud-text">SYS_READY</div>
+        <div class="hud-markers">
+            <span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+    <div class="hud-sidebar right">
+        <div class="social-vertical">
+            <a href="#" class="hud-social"><i class="fab fa-github"></i></a>
+            <a href="#" class="hud-social"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="hud-social"><i class="fab fa-facebook"></i></a>
+        </div>
+        <div class="hud-line"></div>
+    </div>
+
+    <!-- 
+    =============================================
+        LAYER 3: MAIN CONTENT ZONES
+    =============================================
+    -->
+    <main id="main-interface">
+
+        <!-- 
+        /////////////////////////////////////////
+        ZONE 1: HERO / COMMAND CENTER
+        /////////////////////////////////////////
+        -->
+        <section id="home" class="section cyber-hero">
+            <div class="container hero-grid">
+                
+                <!-- Text Data -->
+                <div class="hero-data">
+                    <div class="hero-label">> IDENTITY_VERIFIED</div>
+                    <h1 class="hero-title glitch-effect" data-text="MOHAMED ALKILLANY">
+                        MOHAMED ALKILLANY
+                    </h1>
+                    <h2 class="hero-rank">
+                        CLASS: <span class="neon-text type-writer" data-type='["SENIOR FULL STACK", "SYSTEM ARCHITECT", "TECH INSTRUCTOR"]'></span>
+                        <span class="cursor-blink">_</span>
+                    </h2>
+                    
+                    <div class="hero-terminal-window">
+                        <div class="terminal-header">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="t-title">mission_brief.txt</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p>> Initiating protocol: INNOVATION</p>
+                            <p>> Founder of <strong>STAND Academy</strong> detected.</p>
+                            <p>> Objective: Deploying cutting-edge digital solutions.</p>
+                            <p>> Status: <span class="blink-green">READY FOR DEPLOYMENT</span></p>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="cybr-btn">
+                            INITIATE_PROJECTS<span aria-hidden>_</span>
+                            <span aria-hidden class="cybr-btn__glitch">INITIATE_PROJECTS_</span>
+                            <span aria-hidden class="cybr-btn__tag">R25</span>
+                        </a>
+                        <a href="#contact" class="cybr-btn hollow">
+                            ESTABLISH_COMMS<span aria-hidden>_</span>
+                            <span aria-hidden class="cybr-btn__glitch">ESTABLISH_COMMS_</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visual / Hologram -->
+                <div class="hero-visual">
+                    <div class="holo-container">
+                        <div class="holo-ring"></div>
+                        <div class="holo-ring inner"></div>
+                        <div class="profile-hex">
+                            <img src="gg.jpg" alt="Target Subject" class="subject-img">
+                            <div class="scan-line"></div>
+                        </div>
+                        
+                        <!-- Floating Data Chips -->
+                        <div class="data-chip c1">
+                            <i class="fab fa-react"></i> React_Core
+                        </div>
+                        <div class="data-chip c2">
+                            <i class="fab fa-python"></i> Python_Script
+                        </div>
+                        <div class="data-chip c3">
+                            <i class="fas fa-database"></i> SQL_Base
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 
+        /////////////////////////////////////////
+        ZONE 2: DATA FILE (ABOUT)
+        /////////////////////////////////////////
+        -->
+        <section id="about" class="section cyber-about">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 class="glitch-header" data-text="DATA_FILE // 01">DATA_FILE // 01</h2>
+                    <div class="heading-bar"></div>
+                </div>
+
+                <div class="about-interface">
+                    <!-- Left: Profile Scan -->
+                    <div class="profile-scan-container">
+                        <div class="scan-frame">
+                            <img src="images/profile.jpg" alt="Profile Scan" class="scan-img">
+                            <div class="hud-corners"></div>
+                            <div class="analyzing-text">ANALYZING...</div>
+                        </div>
+                        <div class="stats-matrix">
+                            <div class="stat-cell">
+                                <span class="s-val">10+</span>
+                                <span class="s-label">CYCLES (YEARS)</span>
+                            </div>
+                            <div class="stat-cell">
+                                <span class="s-val">50+</span>
+                                <span class="s-label">SYSTEMS BUILT</span>
+                            </div>
+                            <div class="stat-cell">
+                                <span class="s-val">1K+</span>
+                                <span class="s-label">UNITS TRAINED</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info Tabs -->
+                    <div class="data-readout">
+                        <div class="tab-controls">
+                            <button class="cyber-tab active" data-target="bio">>> BIO_LOG</button>
+                            <button class="cyber-tab" data-target="edu">>> EDU_PATH</button>
+                            <button class="cyber-tab" data-target="cert">>> CERT_KEYS</button>
+                        </div>
+
+                        <div class="tab-display-area">
+                            <!-- BIO -->
+                            <div id="bio" class="tab-content active">
+                                <p class="console-text">
+                                    <span class="prompt">user@alkillany:~$</span> cat biography.txt<br>
+                                    > Identity: Mohamed Alkillany.<br>
+                                    > Role: Senior Full Stack Developer & Instructor.<br>
+                                    > Base: Cairo, Sector EG.<br>
+                                    > Mission: Founder of STAND Academy. Architecting digital empires through code and mentorship.
+                                </p>
+                            </div>
+
+                            <!-- EDUCATION -->
+                            <div id="edu" class="tab-content">
+                                <ul class="cyber-list">
+                                    <li>
+                                        <span class="time-stamp">[MASTER]</span>
+                                        <span class="data">Web Technologies @ AUC</span>
+                                    </li>
+                                    <li>
+                                        <span class="time-stamp">[BACHELOR]</span>
+                                        <span class="data">Computer Science @ Cairo University</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- CERTS -->
+                            <div id="cert" class="tab-content">
+                                <div class="cert-grid">
+                                    <div class="cert-chip"><i class="fab fa-microsoft"></i> MS_EXPERT</div>
+                                    <div class="cert-chip"><i class="fab fa-google"></i> GOOGLE_DEV</div>
+                                    <div class="cert-chip"><i class="fas fa-code"></i> FS_NANO</div>
+                                    <div class="cert-chip"><i class="fas fa-shield-alt"></i> CYBER_SEC</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="#" class="download-link">[ DOWNLOAD_CV.PDF ]</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+        /////////////////////////////////////////
+        ZONE 3: SKILL MATRIX
+        /////////////////////////////////////////
+        -->
+        <section id="skills" class="section cyber-skills">
+            <div class="bg-grid"></div>
+            <div class="container">
+                <div class="section-heading text-right">
+                    <h2 class="glitch-header" data-text="SKILL_MATRIX // 02">SKILL_MATRIX // 02</h2>
+                    <div class="heading-bar right"></div>
+                </div>
+
+                <div class="skills-dashboard">
+                    <!-- Filters -->
+                    <div class="skill-nav">
+                        <button class="skill-btn active" data-filter="fe">FRONT_END</button>
+                        <button class="skill-btn" data-filter="be">BACK_END</button>
+                        <button class="skill-btn" data-filter="tool">TOOLS_&_OS</button>
+                    </div>
+
+                    <!-- Visualizers -->
+                    <div class="skill-visualizer">
+                        
+                        <!-- FE -->
+                        <div class="skill-group active" id="fe">
+                            <div class="skill-bar-container">
+                                <div class="sb-info"><span>HTML5 / CSS3</span> <span class="sb-val">98%</span></div>
+                                <div class="sb-track"><div class="sb-fill" style="width: 98%"></div></div>
+                            </div>
+                            <div class="skill-bar-container">
+                                <div class="sb-info"><span>JAVASCRIPT (ES6+)</span> <span class="sb-val">92%</span></div>
+                                <div class="sb-track"><div class="sb-fill" style="width: 92%"></div></div>
+                            </div>
+                            <div class="skill-bar-container">
+                                <div class="sb-info"><span>REACT / VUE</span> <span class="sb-val">88%</span></div>
+                                <div class="sb-track"><div class="sb-fill" style="width: 88%"></div></div>
+                            </div>
+                        </div>
+
+                        <!-- BE -->
+                        <div class="skill-group" id="be">
+                            <div class="skill-bar-container">
+                                <div class="sb-info"><span>PYTHON / DJANGO</span> <span class="sb-val">95%</span></div>
+                                <div class="sb-track"><div class="sb-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-bar-container">
+                                <div class="sb-info"><span>PHP / LARAVEL</span> <span class="sb-val">90%</span></div>
+                                <div class="sb-track"><div class="sb-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-bar-container">
+                                <div class="sb-info"><span>SQL / MONGODB</span> <span class="sb-val">92%</span></div>
+                                <div class="sb-track"><div class="sb-fill" style="width: 92%"></div></div>
+                            </div>
+                        </div>
+
+                        <!-- TOOLS -->
+                        <div class="skill-group" id="tool">
+                            <div class="skill-hex-grid">
+                                <div class="hex-item">LINUX</div>
+                                <div class="hex-item">DOCKER</div>
+                                <div class="hex-item">GIT</div>
+                                <div class="hex-item">AWS</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+        /////////////////////////////////////////
+        ZONE 4: DEPLOYED SYSTEMS (PROJECTS)
+        /////////////////////////////////////////
+        -->
+        <section id="projects" class="section cyber-projects">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 class="glitch-header" data-text="DEPLOYED_SYSTEMS // 03">DEPLOYED_SYSTEMS // 03</h2>
+                    <div class="heading-bar"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- PROJECT 1 (Featured) -->
+                    <div class="cyber-card project-featured">
+                        <div class="card-visual">
+                            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="MyPSP">
+                            <div class="card-overlay">
+                                <a href="https://devkillany.github.io/mypsp/" target="_blank" class="scan-btn">
+                                    <i class="fas fa-eye"></i> ACCESS_SYSTEM
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card-data">
+                            <div class="data-header">
+                                <h3>PROJECT: MyPSP</h3>
+                                <span class="status-tag">LIVE</span>
+                            </div>
+                            <p class="data-desc">
+                                > Advanced gaming community platform.<br>
+                                > Features: User Hub, News Feed, Interactive UI.
+                            </p>
+                            <div class="tech-tags">
+                                <span>HTML5</span><span>CSS3</span><span>JS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 2 -->
+                    <div class="cyber-card">
+                        <div class="card-visual">
+                            <img src="https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="E-Com">
+                            <div class="card-overlay">
+                                <a href="#" class="scan-btn"><i class="fas fa-eye"></i> VIEW</a>
+                            </div>
+                        </div>
+                        <div class="card-data">
+                            <div class="data-header">
+                                <h3>SYSTEM: E-COMMERCE</h3>
+                            </div>
+                            <p class="data-desc">> Full stack shopping solution with payment gateway integration.</p>
+                            <div class="tech-tags">
+                                <span>REACT</span><span>NODE</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROJECT 3 -->
+                    <div class="cyber-card">
+                        <div class="card-visual">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Dashboard">
+                            <div class="card-overlay">
+                                <a href="#" class="scan-btn"><i class="fas fa-eye"></i> VIEW</a>
+                            </div>
+                        </div>
+                        <div class="card-data">
+                            <div class="data-header">
+                                <h3>SYSTEM: ADMIN_DASH</h3>
+                            </div>
+                            <p class="data-desc">> Analytics and management control panel for enterprise use.</p>
+                            <div class="tech-tags">
+                                <span>VUE</span><span>FIREBASE</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+        /////////////////////////////////////////
+        ZONE 5: USER LOGS (TESTIMONIALS)
+        /////////////////////////////////////////
+        -->
+        <section id="testimonials" class="section cyber-testi">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <h2 class="glitch-header" data-text="USER_LOGS // 04">USER_LOGS // 04</h2>
+                </div>
+
+                <div class="logs-container">
+                    <div class="log-window">
+                        <div class="log-header">
+                            <span class="log-id">LOG_ID: #4021</span>
+                            <span class="log-time">TIMESTAMP: 2026.05.20</span>
+                        </div>
+                        <div class="log-body">
+                            <p class="scrolling-text">
+                                "Engineer Mohamed is an absolute professional. The system he built for our company exceeded all parameters. Code quality is 100% optimized."
+                            </p>
+                        </div>
+                        <div class="log-footer">
+                            <div class="user-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                            </div>
+                            <div class="user-details">
+                                <span class="u-name">AHMED MAHMOUD</span>
+                                <span class="u-role">CEO, TECH_CORP</span>
+                            </div>
+                            <div class="star-rating">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+        /////////////////////////////////////////
+        ZONE 6: UPLINK (CONTACT)
+        /////////////////////////////////////////
+        -->
+        <section id="contact" class="section cyber-contact">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 class="glitch-header" data-text="ESTABLISH_UPLINK // 05">ESTABLISH_UPLINK // 05</h2>
+                    <div class="heading-bar"></div>
+                </div>
+
+                <div class="uplink-interface">
+                    <div class="uplink-status">
+                        <h3>CONNECTION STATUS: <span class="blink-green">STABLE</span></h3>
+                        <div class="contact-methods">
+                            <div class="method-row">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>SECTOR: CAIRO, EG</span>
+                            </div>
+                            <div class="method-row">
+                                <i class="fas fa-envelope"></i>
+                                <span>MAIL: mohamedayman0000@outlook.com</span>
+                            </div>
+                            <div class="method-row">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>COMM: +20 100 062 1479</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="uplink-form">
+                        <div class="input-group">
+                            <label>USER_ID (NAME)</label>
+                            <input type="text" class="cyber-input" placeholder="ENTER IDENTIFIER..." required>
+                        </div>
+                        <div class="input-group">
+                            <label>COMM_CHANNEL (EMAIL)</label>
+                            <input type="email" class="cyber-input" placeholder="ENTER ADDRESS..." required>
+                        </div>
+                        <div class="input-group">
+                            <label>DATA_PACKET (MESSAGE)</label>
+                            <textarea class="cyber-input textarea" rows="5" placeholder="INPUT DATA..." required></textarea>
+                        </div>
+                        <button type="submit" class="cybr-btn full-width">
+                            TRANSMIT_DATA<span aria-hidden>_</span>
+                            <span aria-hidden class="cybr-btn__glitch">TRANSMIT_DATA_</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+    =============================================
+        LAYER 4: FOOTER / SYSTEM SHUTDOWN
+    =============================================
+    -->
+    <footer class="cyber-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="f-col">
+                    <h4>SYSTEM_INFO</h4>
+                    <p>MK-OS v4.0. Built for high-performance web operations.</p>
+                </div>
+                <div class="f-col center">
+                    <div class="f-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p class="copyright">&copy; 2026 ENG. MOHAMED ALKILLANY. ALL RIGHTS RESERVED.</p>
+                </div>
+                <div class="f-col right">
+                    <a href="#home" class="scroll-top-btn"><i class="fas fa-arrow-up"></i> TOP</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EXTERNAL LIBRARIES -->
+    <!-- Three.js for 3D Background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for High Performance Animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Text Scramble Effect -->
+    <script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+
+    <!-- MAIN CORE SCRIPT -->
+    <script src="Protofolio2.js"></script>
+
+</body>
+</html>
